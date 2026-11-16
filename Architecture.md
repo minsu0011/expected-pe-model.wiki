@@ -1,4 +1,4 @@
-# 상태 추정과 배수 조정을 나누기
+# 구성 요소와 데이터 흐름
 
 v0.4는 upstream regime 생성기가 아니라 그 출력 위의 overlay다. 상태 확률이 관측 시점에 준비돼 있어야 utility·조정 강도를 계산할 수 있다. upstream이 바뀌면 overlay 출력이 달라져도 overlay 자체의 개선이라고 단정할 수 없다.
 
